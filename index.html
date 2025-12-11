@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ HWMA - Bảo Trì Phần Cứng | E-TRUE</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        /* CSS tùy chỉnh theo Brand Kit E-TRUE */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Than Đá Đậm */
+            color: #EAEAEA; /* Xám Trắng */
+        }
+
+        /* Màu nhấn đặc trưng */
+        .text-cyan-neon { color: #66FCF1; }
+        .bg-cyan-neon { background-color: #66FCF1; }
+        .border-cyan-neon { border-color: #66FCF1; }
+        .shadow-cyan { box-shadow: 0 0 15px rgba(102, 252, 241, 0.3); }
+
+        /* Card Style cho Wix */
+        .content-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            transition: all 0.3s ease;
+            border-radius: 0.5rem;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            border-color: #66FCF1;
+        }
+
+        /* Badge cho Brand Name */
+        .brand-badge {
+            background-color: #21262d;
+            color: #c9d1d9;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            border: 1px solid #30363d;
+            display: inline-block;
+            margin: 0.25rem;
+            transition: all 0.2s;
+        }
+        .brand-badge:hover {
+            border-color: #66FCF1;
+            color: #66FCF1;
+            background-color: rgba(102, 252, 241, 0.1);
+        }
+
+        /* Service Level Column Highlighting */
+        .service-col.highlighted {
+            border: 2px solid #66FCF1;
+            background-color: rgba(22, 27, 34, 0.9);
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        /* Nền chấm bi nhẹ */
+        .dotted-background {
+            background-image: radial-gradient(#66fcf111 1px, transparent 1px);
+            background-size: 25px 25px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-[#0d1117]/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-cyan-neon tracking-wider">E/TRUE</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#overview" class="text-gray-300 hover:text-cyan-neon transition-colors">Tổng Quan</a>
+                <a href="#brands" class="text-gray-300 hover:text-cyan-neon transition-colors">Hỗ Trợ</a>
+                <a href="#plans" class="text-gray-300 hover:text-cyan-neon transition-colors">Gói Dịch Vụ</a>
+                <a href="#contact" class="px-4 py-2 border border-cyan-neon text-cyan-neon rounded-md hover:bg-cyan-neon hover:text-black transition-all">Liên Hệ</a>
+            </nav>
+            <button class="md:hidden text-white">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section id="home" class="py-20 md:py-32 dotted-background">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                    Dịch Vụ <span class="text-cyan-neon">HWMA</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-400 mt-2 font-light">Hardware Management Agreement</p>
+                <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-300">
+                    Giải pháp bảo trì phần cứng toàn diện. Cung cấp thiết bị mới và thiết bị đã ngưng sản xuất (End-of-Life) & Linh kiện thay thế chính hãng.
+                </p>
+                <div class="mt-10">
+                    <a href="#plans" class="bg-cyan-neon text-black font-bold py-3 px-8 rounded-lg transition-all text-lg hover:shadow-cyan">
+                        Xem Các Gói Hỗ Trợ
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Supported Brands & Categories -->
+        <section id="brands" class="py-16 bg-[#10161d]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span class="text-cyan-neon font-semibold tracking-wider">KHẢ NĂNG HỖ TRỢ TOÀN DIỆN</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Hệ Thống Phần Cứng & Đối Tác</h2>
+                    <p class="text-gray-400 mt-2">Chúng tôi hỗ trợ đa dạng các hãng phần cứng hàng đầu thế giới</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Servers -->
+                    <div class="content-card p-6">
+                        <div class="flex items-center mb-4 text-cyan-neon">
+                            <i class="fas fa-server text-3xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-white">Server</h3>
+                        </div>
+                        <div class="flex flex-wrap">
+                            <span class="brand-badge">IBM</span>
+                            <span class="brand-badge">Fujitsu</span>
+                            <span class="brand-badge">Lenovo</span>
+                            <span class="brand-badge">Dell</span>
+                            <span class="brand-badge">Huawei</span>
+                            <span class="brand-badge">HP</span>
+                            <span class="brand-badge">Oracle</span>
+                            <span class="brand-badge">Sun</span>
+                            <span class="brand-badge">Supermicro</span>
+                            <span class="brand-badge">Cisco</span>
+                        </div>
+                    </div>
+
+                    <!-- Storage -->
+                    <div class="content-card p-6">
+                        <div class="flex items-center mb-4 text-cyan-neon">
+                            <i class="fas fa-hdd text-3xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-white">Storage</h3>
+                        </div>
+                        <div class="flex flex-wrap">
+                            <span class="brand-badge">HP 3PAR</span>
+                            <span class="brand-badge">NetApp</span>
+                            <span class="brand-badge">EMC</span>
+                            <span class="brand-badge">Hitachi</span>
+                            <span class="brand-badge">Dell Compellent</span>
+                            <span class="brand-badge">Inspur</span>
+                            <span class="brand-badge">Oracle</span>
+                            <span class="brand-badge">StorageTek</span>
+                        </div>
+                    </div>
+
+                    <!-- Network -->
+                    <div class="content-card p-6">
+                        <div class="flex items-center mb-4 text-cyan-neon">
+                            <i class="fas fa-network-wired text-3xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-white">Network</h3>
+                        </div>
+                        <div class="flex flex-wrap">
+                            <span class="brand-badge">Juniper</span>
+                            <span class="brand-badge">Cisco</span>
+                            <span class="brand-badge">Arista</span>
+                            <span class="brand-badge">F5</span>
+                            <span class="brand-badge">Sophos</span>
+                            <span class="brand-badge">Fortinet</span>
+                        </div>
+                    </div>
+
+                    <!-- Operating System -->
+                    <div class="content-card p-6">
+                        <div class="flex items-center mb-4 text-cyan-neon">
+                            <i class="fab fa-linux text-3xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-white">OS</h3>
+                        </div>
+                        <div class="flex flex-wrap">
+                            <span class="brand-badge">Red Hat</span>
+                            <span class="brand-badge">AIX</span>
+                            <span class="brand-badge">Oracle</span>
+                            <span class="brand-badge">Solaris</span>
+                            <span class="brand-badge">DUX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Service Plans (Table) -->
+        <section id="plans" class="py-20 dotted-background">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Lựa Chọn Gói Hỗ Trợ Phù Hợp</h2>
+                    <p class="mt-4 text-gray-400">
+                        Khách hàng có sự linh hoạt để chọn kế hoạch hỗ trợ phù hợp nhất với nhu cầu kinh doanh của mình.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 items-end max-w-6xl mx-auto">
+                    
+                    <!-- Basic Plan -->
+                    <div class="content-card service-col p-8 rounded-lg relative">
+                        <h3 class="text-2xl font-bold text-white mb-2">Basic</h3>
+                        <p class="text-gray-500 mb-6 text-sm">Dành cho nhu cầu cơ bản</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-cyan-neon">Level 1</span>
+                            <span class="text-gray-400"> Support</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fas fa-clock text-cyan-neon mt-1 mr-3"></i>
+                                <span>Phản hồi: <strong>24x7x4 giờ</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                                <span class="text-gray-500">Cam kết sửa chữa (CTR)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                                <span class="text-gray-500">Cung cấp linh kiện</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-3 border border-gray-600 text-center rounded hover:border-cyan-neon hover:text-cyan-neon transition-colors">Liên hệ báo giá</a>
+                    </div>
+
+                    <!-- Platinum Plan (Highlighted) -->
+                    <div class="service-col highlighted p-10 rounded-lg relative bg-[#1c242e]">
+                        <div class="absolute top-0 right-0 bg-cyan-neon text-black text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">KHUYÊN DÙNG</div>
+                        <h3 class="text-3xl font-bold text-white mb-2">Platinum</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Dịch vụ cao cấp nhất</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-bold text-cyan-neon">VIP</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-white">
+                            <li class="flex items-start">
+                                <i class="fas fa-bolt text-cyan-neon mt-1 mr-3"></i>
+                                <span>Phản hồi siêu tốc: <strong>24x7x2 giờ</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-tools text-cyan-neon mt-1 mr-3"></i>
+                                <span>Cam kết sửa chữa (CTR):<br>
+                                <span class="text-sm text-gray-400">6h / 8h / 12h / 24h</span></span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-cyan-neon mt-1 mr-3"></i>
+                                <span>Bao gồm cung cấp linh kiện</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-4 bg-cyan-neon text-black font-bold text-center rounded hover:shadow-[0_0_20px_rgba(102,252,241,0.4)] transition-all">Đăng Ký Ngay</a>
+                    </div>
+
+                    <!-- Gold Plan -->
+                    <div class="content-card service-col p-8 rounded-lg relative">
+                        <h3 class="text-2xl font-bold text-white mb-2">Gold</h3>
+                        <p class="text-gray-500 mb-6 text-sm">Cân bằng chi phí & hiệu năng</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-cyan-neon">Pro</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fas fa-clock text-cyan-neon mt-1 mr-3"></i>
+                                <span>Phản hồi: <strong>24x7x4 giờ</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-tools text-cyan-neon mt-1 mr-3"></i>
+                                <span>Cam kết sửa chữa (CTR):<br>
+                                <span class="text-sm text-gray-400">6h / 8h / 12h / 24h</span></span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-cyan-neon mt-1 mr-3"></i>
+                                <span>Bao gồm cung cấp linh kiện</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-3 border border-gray-600 text-center rounded hover:border-cyan-neon hover:text-cyan-neon transition-colors">Liên hệ báo giá</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Final CTA -->
+        <section id="contact" class="py-16 md:py-24 bg-[#10161d]">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Tối Ưu Hóa Hạ Tầng Của Bạn Ngay Hôm Nay</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-gray-400">
+                    Đảm bảo hoạt động liên tục cho doanh nghiệp với dịch vụ HWMA chuyên nghiệp từ E-TRUE.
+                </p>
+                <div class="mt-8 flex flex-col md:flex-row justify-center gap-6">
+                    <a href="mailto:Sales.ict@etrue-vn.com" class="flex items-center justify-center gap-2 bg-cyan-neon text-black font-bold py-3 px-8 rounded-lg hover:shadow-cyan transition-all">
+                        <i class="fas fa-envelope"></i> Sales.ict@etrue-vn.com
+                    </a>
+                    <a href="tel:+84394004568" class="flex items-center justify-center gap-2 border border-gray-600 text-white font-bold py-3 px-8 rounded-lg hover:border-cyan-neon hover:text-cyan-neon transition-all">
+                        <i class="fas fa-phone-alt"></i> +84 394 004 568
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0d1117] border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <p>&copy; 2024 E-TRUE. All Rights Reserved.</p>
+            <div class="mt-2 text-sm">
+                Địa chỉ: 1/2 Út Tịch, Phường 4, Quận Tân Bình, TP.HCM
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
